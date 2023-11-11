@@ -25,8 +25,18 @@ Apple Vision Pro is a groundbreaking AR headset.
 **Pricing and Availability**: Starting at $3,499, available early next year in the U.S.  
 [More details](https://www.apple.com/apple-vision-pro)
 
-# Get Started
-https://developer.apple.com/visionos/developer-kit/
+### Get Started
+## Apple Vision Pro developer kit
+[https://developer.apple.com/visionos/developer-kit/](https://developer.apple.com/visionos/developer-kit/)Apple Vision Pro developer kit
+Have an innovative idea for an app or game for visionOS that requires building and testing on Apple Vision Pro? Apply for an Apple Vision Pro developer kit. This kit will help you deliver amazing spatial experiences by letting you quickly build, iterate, and test on Vision Pro.
+
+Apply for Unity Polyspatial Beta
+[https://create.unity.com/spatial](https://create.unity.com/spatial)
+UNITY’S BETA PROGRAM FOR CREATING SPATIAL EXPERIENCES
+Get started with spatial creation
+Be the first to create for Apple’s visionOS platform
+Unity is excited to collaborate with Apple to bring familiar and powerful authoring tools for creating immersive games and apps for this new spatial computing platform, Apple Vision Pro. Your apps will get access to benefits such as pass-through and Dynamic Foveated Rendering, in addition to popular Unity features like AR Foundation and XR Interaction Toolkit.
+
 
 [Overview](https://developer.apple.com/documentation/visionos#Overview)
 visionOS is the operating system that powers Apple Vision Pro. Use visionOS together with familiar tools and technologies to build immersive apps and games for spatial computing.
@@ -49,23 +59,23 @@ People can select an element by looking at it and tapping their fingers together
 [Dive into featured sample apps](https://developer.apple.com/documentation/visionos#Dive-into-featured-sample-apps)
 Explore the core concepts for all visionOS apps with Hello World. Understand how to detect custom gestures using ARKit with Happy Beam. Discover streaming 2D and stereoscopic media with Destination Video. And learn how to build 3D scenes with RealityKit and Reality Composer Pro with Diorama and Swift Splash.
 
-Hello World
+[Hello World](https://developer.apple.com/documentation/visionos/world)
 Use windows, volumes, and immersive spaces to teach people about the Earth.
 ![Hello-World-intro@2x](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/57ede27f-4bfd-462d-afb6-ba0257413435)
 
-Destination Video
+[Destination Video](https://developer.apple.com/documentation/visionos/destination-video)
 Leverage 3D video and Spatial Audio to deliver an immersive experience.
 ![Destination-Video-intro@2x](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/cdaed193-a6cc-44c9-bbe0-4be04b9314b2)
 
-Happy Beam
+[Happy Beam](https://developer.apple.com/documentation/visionos/happybeam)
 Leverage a Full Space to create a fun game using ARKit.
 ![Happy-Beam-intro@2x](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/53923b49-a7ca-489c-8d0a-8647c15e5c61)
 
-Diorama
+[Diorama](https://developer.apple.com/documentation/visionos/diorama)
 Design scenes for your visionOS app using Reality Composer Pro.
 ![Diorama-intro@2x](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/fc39d348-15b3-4cd7-b593-fab19e712dd8)
 
-Swift Splash
+[Swift Splash](https://developer.apple.com/documentation/visionos/swift-splash)
 Use RealityKit to create an interactive ride in visionOS.
 ![Swift-Splash-intro@2x](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/6874e708-a55a-438a-806b-83e000b8b9a7)
 
@@ -82,6 +92,10 @@ The operating system for Apple Vision Pro. Use visionOS with familiar tools to b
 
 **Developing for visionOS**: Requires a Mac with Apple silicon.  
 [Get started with visionOS](https://www.apple.com/visionos/get-started)
+
+## Create immersive Unity apps
+Explore how you can use Unity to create engaging and immersive experiences for visionOS. We'll share how Unity integrates seamlessly with Apple frameworks, take you through the tools you can use to build natively for the platform, and show you how volume cameras can bring your existing scenes into visionOS windows, volumes, and spaces. Discover how to incorporate visionOS features like passthrough and scene understanding, customize your visuals with Shader Graph, and adapt your interactions to work with spatial input.
+https://developer.apple.com/videos/play/wwdc2023/10088
 
 
 ## Principles of spatial design
