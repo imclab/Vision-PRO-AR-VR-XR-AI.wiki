@@ -1,4 +1,4 @@
-# Adventures in AR VR XR AI code &amp; research - VisionOS, iOS, ARfoundation, Oculus, ChatGPT, OpenCV, ML
+# # Adventures in AR VR XR AI code &amp; research - VisionOS, iOS, ARfoundation, Oculus, ChatGPT, OpenCV, ML
 
 Our interest lies at the intersection of virtual & real, mind & matter, imagination & manifestation and the 
 	New possibilities for collaborative creativity, education & problem solving
@@ -7,16 +7,17 @@ Our interest lies at the intersection of virtual & real, mind & matter, imaginat
 
 ![a438ce65-b962-4ac6-aaf7-2d66373e2039-1](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/d83fe627-c9df-4040-bbbe-d8d705d223ba)
 
-Spatial computing is THE next major paradigm shift
+## Spatial computing is THE next major paradigm shift
 	Moving from tiny screens to VR to AR to R(eality) 
 	Broadening horizons & augmenting life and 
 	Transforming us & the universe forever.
+## 
 ![skinned-mesh-sampling-example](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/b3411303-ddd1-42e3-9f3f-4ddd6992c9ee)
 ![banner001](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/9e8ed196-333c-40e8-b922-2c52e7c7f189)
 
 
 
-## Apple Vision Pro Headset
+## ## Apple Vision Pro Headset
 ![Apple Vision Pro Headset](https://www.apple.com/apple-vision-pro/image.jpg)  
 Apple Vision Pro is a groundbreaking AR headset.  
 [Watch Overview Video](https://www.youtube.com/watch?v=OFvXuyITwBI)
@@ -54,7 +55,7 @@ https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/cd42ae1d-d4c4-432
 
 
 
-### Video Tutorials
+## ### Video Tutorials
 1. ![hqdefault](https://github.com/imclab/Vision-Pro-Quest-AR-VR-XR-AI/assets/391299/12d269b0-6999-4662-8641-bb78bd21077d) - [Video Playlist](https://www.youtube.com/playlist?list=PLQMQNmwN3FvzWkFK_6ElHHxLlgaRCjmkv)
 2. ![hqdefault(1)](https://github.com/imclab/Vision-Pro-Quest-AR-VR-XR-AI/assets/391299/34f435f4-5570-4264-a5a8-df78547834b7) - [Video Playlist](https://www.youtube.com/playlist?list=PLQMQNmwN3Fvyyc2wni4Uf8KfLjI5UlXru)
 3. ![hqdefault(2)](https://github.com/imclab/Vision-Pro-Quest-AR-VR-XR-AI/assets/391299/203bcf4b-cca4-4e97-92cc-a2f4f42989db) - [Video Playlist](https://www.youtube.com/playlist?list=PLQMQNmwN3Fvztz9kk-SJJpLQwl1a_Ukzq)
