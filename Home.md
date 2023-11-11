@@ -1,4 +1,4 @@
-### Adventures in AR VR XR AI code &amp; research - VisionOS, iOS, ARfoundation, Oculus, ChatGPT, OpenCV, ML
+### AR VR XR AI code &amp; research - VisionOS, iOS, ARfoundation, Oculus, ChatGPT, OpenCV, ML
 
 Our interest lies at the intersection of virtual & real, mind & matter, imagination & manifestation and the 
 	New possibilities for collaborative creativity, education & problem solving
