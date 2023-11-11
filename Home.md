@@ -6,7 +6,7 @@ New possibilities for collaborative creativity, education & problem solving
 Radical new forms of storytelling & data visualization
 Magic & play made possible by AR, VR, XR & AI
 ![a438ce65-b962-4ac6-aaf7-2d66373e2039-1](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/d83fe627-c9df-4040-bbbe-d8d705d223ba)
-
+### THIS REPO IS STILL UNDER CONSTRUCTION
 ## Spatial computing is THE next major paradigm shift
 Moving from tiny screens to VR to AR to R(eality) 
 Broadening horizons & augmenting life and 
