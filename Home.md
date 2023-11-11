@@ -1,4 +1,4 @@
-# # Adventures in AR VR XR AI code &amp; research - VisionOS, iOS, ARfoundation, Oculus, ChatGPT, OpenCV, ML
+### Adventures in AR VR XR AI code &amp; research - VisionOS, iOS, ARfoundation, Oculus, ChatGPT, OpenCV, ML
 
 Our interest lies at the intersection of virtual & real, mind & matter, imagination & manifestation and the 
 	New possibilities for collaborative creativity, education & problem solving
@@ -17,13 +17,59 @@ Our interest lies at the intersection of virtual & real, mind & matter, imaginat
 
 
 
-## ## Apple Vision Pro Headset
+## Apple Vision Pro Headset
 ![Apple Vision Pro Headset](https://www.apple.com/apple-vision-pro/image.jpg)  
 Apple Vision Pro is a groundbreaking AR headset.  
 [Watch Overview Video](https://www.youtube.com/watch?v=OFvXuyITwBI)
 
 **Pricing and Availability**: Starting at $3,499, available early next year in the U.S.  
 [More details](https://www.apple.com/apple-vision-pro)
+
+# Get Started
+https://developer.apple.com/visionos/developer-kit/
+
+[Overview](https://developer.apple.com/documentation/visionos#Overview)
+visionOS is the operating system that powers Apple Vision Pro. Use visionOS together with familiar tools and technologies to build immersive apps and games for spatial computing.
+
+Three scenes from visionOS apps that show the Music app, a close-up of the tools associated with a window, and a photo browser.
+
+Developing for visionOS requires a Mac with Apple silicon. Create new apps using SwiftUI to take full advantage of the spectrum of immersion available in visionOS. If you have an existing iPad or iPhone app, add the visionOS destination to your app’s target to gain access to the standard system appearance, and add platform-specific features to create a compelling experience. To provide continuous access to your content in the meantime, deliver a compatible version of your app that runs in visionOS.
+
+[Expand your app into immersive spaces](https://developer.apple.com/documentation/visionos#Expand-your-app-into-immersive-spaces)
+Start with a familiar window-based experience to introduce people to your content. From there, add [SwiftUI](https://developer.apple.com/documentation/SwiftUI) scene types specific to visionOS, such as volumes and spaces. These scene types let you incorporate depth, 3D objects, and immersive experiences.
+
+Build your app’s 3D content with [RealityKit](https://developer.apple.com/documentation/RealityKit) and Reality Composer Pro, and display it with a [RealityView](https://developer.apple.com/documentation/RealityKit/RealityView). In an immersive experience, use [ARKit](https://developer.apple.com/documentation/arkit) to integrate your content with the person’s surroundings.
+
+An illustration that shows a person wearing Apple Vision Pro and looking at three windows and a volume in the space in front of them.
+
+## [Explore new kinds of interaction](https://developer.apple.com/documentation/visionos#Explore-new-kinds-of-interaction)
+People can select an element by looking at it and tapping their fingers together. They can also pinch, drag, zoom, and rotate objects using specific hand gestures. [SwiftUI](https://developer.apple.com/documentation/SwiftUI) provides built-in support for these standard gestures, so rely on them for most of your app’s input. When you want to go beyond the standard gestures, use [ARKit](https://developer.apple.com/documentation/arkit) to create custom gestures.
+<img width="1245" alt="Screenshot 2023-11-11 at 4 52 07 AM" src="https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/d376ea83-cc2b-48c9-9d08-e9b678a3f65d">
+
+[Dive into featured sample apps](https://developer.apple.com/documentation/visionos#Dive-into-featured-sample-apps)
+Explore the core concepts for all visionOS apps with Hello World. Understand how to detect custom gestures using ARKit with Happy Beam. Discover streaming 2D and stereoscopic media with Destination Video. And learn how to build 3D scenes with RealityKit and Reality Composer Pro with Diorama and Swift Splash.
+
+Hello World
+Use windows, volumes, and immersive spaces to teach people about the Earth.
+![Hello-World-intro@2x](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/57ede27f-4bfd-462d-afb6-ba0257413435)
+
+Destination Video
+Leverage 3D video and Spatial Audio to deliver an immersive experience.
+![Destination-Video-intro@2x](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/cdaed193-a6cc-44c9-bbe0-4be04b9314b2)
+
+Happy Beam
+Leverage a Full Space to create a fun game using ARKit.
+![Happy-Beam-intro@2x](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/53923b49-a7ca-489c-8d0a-8647c15e5c61)
+
+Diorama
+Design scenes for your visionOS app using Reality Composer Pro.
+![Diorama-intro@2x](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/fc39d348-15b3-4cd7-b593-fab19e712dd8)
+
+Swift Splash
+Use RealityKit to create an interactive ride in visionOS.
+![Swift-Splash-intro@2x](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/6874e708-a55a-438a-806b-83e000b8b9a7)
+
+
 
 ## VisionOS
 ![VisionOS Interface](https://www.apple.com/visionos/interface.jpg)  
@@ -36,6 +82,11 @@ The operating system for Apple Vision Pro. Use visionOS with familiar tools to b
 
 **Developing for visionOS**: Requires a Mac with Apple silicon.  
 [Get started with visionOS](https://www.apple.com/visionos/get-started)
+
+
+## Principles of spatial design
+Discover the fundamentals of spatial design. Learn how to design with depth, scale, windows, and immersion, and apply best practices for creating comfortable, human-centered experiences that transform reality. Find out how you can use these spatial design principles to extend your existing app or bring a new idea to life.
+
 
 ![skinned-mesh-sampling-example](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/b3411303-ddd1-42e3-9f3f-4ddd6992c9ee)
 ![banner001](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/9e8ed196-333c-40e8-b922-2c52e7c7f189)
