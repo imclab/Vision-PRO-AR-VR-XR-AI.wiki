@@ -11,10 +11,11 @@ Spatial computing is THE next major paradigm shift
 	Moving from tiny screens to VR to AR to R(eality) 
 	Broadening horizons & augmenting life and 
 	Transforming us & the universe forever.
+![banner001](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/9e8ed196-333c-40e8-b922-2c52e7c7f189)
 
 ![skinned-mesh-sampling-example](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/b3411303-ddd1-42e3-9f3f-4ddd6992c9ee)
-![banner001](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/9e8ed196-333c-40e8-b922-2c52e7c7f189)
-forever.
+
+
 ![Demo](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/e6ca3147-0f09-42db-bd5a-0b32abe61dd0)
 ![68747470733a2f2f692e696d6775722e636f6d2f546b31496c4f622e676966](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/04c44ed6-36f6-42a0-8f5b-bc7168f9c0c0)
 
