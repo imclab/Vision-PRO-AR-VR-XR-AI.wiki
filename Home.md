@@ -122,6 +122,14 @@ https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/cd42ae1d-d4c4-432
 ![overview@2x](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/bb494909-af7a-49a6-a98b-0bd8dcccb52b)
 
 ## ### Video Tutorials
+| Left-aligned |  Right-aligned |
+| :---         |           ---: |
+| git status   |  git status    |
+| git diff     |  git diff      |
+
+| ![hqdefault(38)](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/e8c473d2-dd40-4a83-8444-d02fe4325d18) | ![hqdefault(38)](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/e8c473d2-dd40-4a83-8444-d02fe4325d18)   |
+
+
 ![hqdefault(38)](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/e8c473d2-dd40-4a83-8444-d02fe4325d18)
 ![hqdefault(37)](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/5ddb30a0-664c-4bb6-974a-e52ed5083ccb)
 ![hqdefault(36)](https://github.com/imclab/Vision-PRO-AR-VR-XR-AI/assets/391299/0d2936c1-ea4f-4439-a4a3-b91c22c173d2)
